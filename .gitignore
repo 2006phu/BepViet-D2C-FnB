@@ -1,0 +1,28 @@
+# Node.js
+node_modules/
+npm-debug.log*
+.env
+.env.*
+
+# Runtime SQLite database (auto-seeded via npm start / npm run seed)
+backend/data/*.sqlite
+backend/data/*.sqlite-shm
+backend/data/*.sqlite-wal
+
+# Android / Gradle / IntelliJ
+android-app/.gradle/
+android-app/.kotlin/
+android-app/.idea/
+android-app/local.properties
+android-app/**/build/
+*.iml
+*.hprof
+.cxx/
+
+# Office temp lock files & OS artifacts
+~$*.docx
+~$*.pptx
+~$*.xlsx
+*.bak
+.DS_Store
+Thumbs.db

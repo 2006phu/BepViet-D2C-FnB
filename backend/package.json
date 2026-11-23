@@ -1,0 +1,17 @@
+{
+  "name": "d2c-fnb-backend",
+  "version": "1.0.0",
+  "description": "Local Backend for D2C F&B Platform (BếpViệt D2C) - Express + node:sqlite + Socket.IO + AhaMove/Lalamove Adapter",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "seed": "node src/db/seed.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1",
+    "uuid": "^11.0.5"
+  }
+}
