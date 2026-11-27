@@ -19,7 +19,7 @@
 | Mã CV | Hạng mục công việc | Module liên quan | Người phụ trách chính | Phối hợp / Review | Sản phẩm đầu ra | Trạng thái |
 | :-: | :--- | :--- | :--- | :--- | :--- | :-: |
 | W1.1 | Khảo sát yêu cầu đề tài, đặc tả nghiệp vụ & phân tích Use Case | Toàn hệ thống | Vũ Giang Huy | Lê Phú | Sơ đồ Use Case & đặc tả chức năng | Hoàn thành |
-| W1.2 | Thiết kế kiến trúc hệ thống, mô hình CSDL 12 bảng (Physical ERD) & REST/Socket API | Toàn hệ thống | Lê Phú | Vũ Giang Huy | `02_system_architecture.png`, `03_physical_erd.png`, `database.js` | Hoàn thành |
+| W1.2 | Thiết kế kiến trúc hệ thống, mô hình CSDL 12 bảng (Physical ERD) & REST/Socket API | Toàn hệ thống | Lê Phú | Vũ Giang Huy | `fig7_1_system_architecture.png`, `fig5_1_physical_erd.png`, `database.js` | Hoàn thành |
 | W2.1 | Cài đặt Backend Quản lý Thực đơn, Tùy chọn (Chọn 1 bắt buộc / Chọn nhiều), Voucher | Module 1 | Lê Phú | Vũ Giang Huy | `seed.js`, `voucherService.js`, API `/menu`, `/vouchers` | Hoàn thành |
 | W2.2 | Cài đặt Engine Giỏ hàng tách dòng & Công thức tính tổng minh bạch | Module 2 | Vũ Giang Huy | Lê Phú | `CartManager` (Kotlin), `pricingService.js` | Hoàn thành |
 | W2.3 | Xây dựng AhaMove/Lalamove Shipping Adapter & Bộ tính cước theo km | Module 2 & 4 | Lê Phú | Vũ Giang Huy | `shippingAdapter.js`, API `/shipping/quote`, `/call-shipper` | Hoàn thành |
